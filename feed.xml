@@ -4,187 +4,204 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel50/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 09:05:16 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:44:52 -0000</lastBuildDate>
     
         <item>
-            <title>Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32811</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32811</guid>
+            <title>How to train a latest language model from scratch using Transformers and Tokenizers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33369</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33369</guid>
+            <description>Over the past few months, we made several improvements to our transformers and tokenizers libraries, with the goal of making it easier than ever to train a latest language model from scratch. In this post we’ll demo how to train a “small” model (84 M parameters = 6 layers, 768 hi...</description>
+        </item>
+        <item>
+            <title>Industry News: How to generate text: using different decoding methods for language generation with Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33368</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33368</guid>
+            <description>Note: Edited on July 2023 with up-to-date references and examples. According to recent reports, in recent years, there has been an increasing interest in open-ended
+language generation thanks to the rise of large transformer-based
+language models trained on millions of webpages, ...</description>
+        </item>
+        <item>
+            <title>The Reformer - Pushing the limits of language modeling</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33367</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33367</guid>
+            <description>The Reformer model as introduced by Kitaev, Kaiser et al. (2020) is one of the most memory-efficient transformer models for long sequence modeling as of today. In a recent development, recently, long sequence modeling has experienced a surge of interest as can be seen by the many...</description>
+        </item>
+        <item>
+            <title>Block Sparse Matrices for Smaller and Faster Language Models</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33366</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33366</guid>
+            <description>In previous blog
+posts 
+we introduced sparse matrices and what they could do to improve neural networks. The basic assumption is that full dense layers are often overkill and can be pruned without a significant loss in precision. In some cases sparse linear layers can even improv...</description>
+        </item>
+        <item>
+            <title>Transformer-based Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33365</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33365</guid>
+            <description>The transformer-based encoder-decoder model was introduced by Vaswani
+et al. in the famous Attention is all you need
+paper and is today the de-facto
+standard encoder-decoder architecture in natural language processing
+(NLP). In a recent development, recently, there has been a lot...</description>
+        </item>
+        <item>
+            <title>Hyperparameter Search with Transformers and Ray Tune</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33364</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33364</guid>
+            <description>With cutting edge research implementations, thousands of trained models easily accessible, the Hugging Face transformers library has become critical to the success and growth of natural language processing today. Industry observers note that for any machine learning model to achi...</description>
+        </item>
+        <item>
+            <title>Porting fairseq wmt19 translation system to transformers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33363</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33363</guid>
+            <description>This article is an attempt to document how fairseq wmt19 translation system was ported to transformers. I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator. I read the short paper: Facebook FAIR's WMT19 News...</description>
+        </item>
+        <item>
+            <title>Breaking: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33362</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33362</guid>
+            <description>Transformer-based encoder-decoder models were proposed in Vaswani et
+al. (2017) and have recently
+experienced a surge of interest, e.g. Lewis et al. (2019), Raffel et al. (2019), Zhang et al. (2020), Zaheer et al. (2020), Yan et al. (2020). In a recent development, similar to BER...</description>
+        </item>
+        <item>
+            <title>Breaking: How we sped up transformer inference 100x for 🤗 API customers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33361</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33361</guid>
+            <description>It has been revealed that 🤗 Transformers has become the default library for data scientists all around the world to explore state of the art NLP models and build new NLP features. With over 5,000 pre-trained and fine-tuned models available, in over 250 languages, it is a rich pla...</description>
+        </item>
+        <item>
+            <title>Latest Update: Fit More and Train Faster With ZeRO via DeepSpeed and FairScale</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33360</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33360</guid>
+            <description>A guest blog post by Hugging Face fellow Stas Bekman. As recent Machine Learning models have been growing much faster than the amount of GPU memory added to newly released cards, many users are unable to train or even just load some of those huge models onto their hardware. While...</description>
+        </item>
+        <item>
+            <title>Industry News: Faster TensorFlow models in Hugging Face Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33359</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33359</guid>
+            <description>In the last few months, the Hugging Face team has been working hard on improving Transformers’ TensorFlow models to make them more robust and faster. The recent improvements are mainly focused on two aspects:. According to recent reports, to demonstrate the computational performa...</description>
+        </item>
+        <item>
+            <title>Hugging Face on PyTorch / XLA TPUs</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33358</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33358</guid>
+            <description>It has been revealed that the PyTorch-TPU project originated as a collaborative effort between the Facebook PyTorch and Google TPU teams and officially launched at the 2019 PyTorch Developer Conference 2019. Since then, we’ve worked with the Hugging Face team to bring first-class...</description>
+        </item>
+        <item>
+            <title>Retrieval Augmented Generation with Huggingface Transformers and Ray</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33357</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33357</guid>
+            <description>Recent findings suggest that huggingface Transformers recently added the Retrieval Augmented Generation (RAG) model, a new NLP architecture that leverages external documents (like Wikipedia) to augment its knowledge and achieve state of the art results on knowledge-intensive task...</description>
+        </item>
+        <item>
+            <title>Simple considerations for simple people building fancy neural networks</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33356</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33356</guid>
+            <description>Sources indicate that as machine learning continues penetrating all aspects of the industry, neural networks have never been so hyped. For instance, models like GPT-3 have been all over social media in the past few weeks and continue to make headlines outside of tech news outlets...</description>
+        </item>
+        <item>
+            <title>Hugging Face Reads, Feb. 2021 - Long-range Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33355</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33355</guid>
+            <description>Co-written by Teven Le Scao, Patrick Von Platen, Suraj Patil, Yacine Jernite and Victor Sanh. Industry observers note that each month, we will choose a topic to focus on, reading a set of four papers recently published on the subject. We will then write a short blog post summariz...</description>
+        </item>
+        <item>
+            <title>Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33354</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33354</guid>
+            <description>Wav2Vec2 is a pretrained model for Automatic Speech Recognition (ASR)
+and was released in September
+2020
+by Alexei Baevski, Michael Auli, and Alex Conneau. It has been revealed that using a novel contrastive pretraining objective, Wav2Vec2 learns
+powerful speech representations f...</description>
+        </item>
+        <item>
+            <title>Breaking: My Journey to a serverless transformers pipeline on Google Cloud</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33353</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33353</guid>
+            <description>According to recent reports, this article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementation. Finally, we'll summarize th...</description>
+        </item>
+        <item>
+            <title>The Partnership: Amazon SageMaker and Hugging Face</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33352</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33352</guid>
+            <description>Today, we announce a strategic partnership between Hugging Face and Amazon to make it easier for companies to leverage State of the Art Machine Learning models, and ship cutting-edge NLP features faster. Through this partnership, Hugging Face is leveraging Amazon Web Services as ...</description>
+        </item>
+        <item>
+            <title>Understanding BigBird's Block Sparse Attention</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33351</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33351</guid>
+            <description>Transformer-based models have shown to be very useful for many NLP tasks. However, a major limitation of transformers-based models is its O(n2)O(n^2)O(n2) time &amp; memory complexity (where nnn is sequence length). Hence, it's computationally very expensive to apply transformer-base...</description>
+        </item>
+        <item>
+            <title>Breaking: Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33350</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33350</guid>
+            <description>In case you missed it: on March 25th we announced a collaboration with Amazon SageMaker to make it easier to create State-of-the-Art Machine Learning models, and ship cutting-edge NLP features faster. Together with the SageMaker team, we built 🤗  Transformers optimized Deep Learn...</description>
+        </item>
+        <item>
+            <title>Introducing 🤗 Accelerate</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33349</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33349</guid>
+            <description>Run your raw PyTorch training scripts on any kind of device. Most high-level libraries above PyTorch provide support for distributed training and mixed precision, but the abstraction they introduce require a user to learn a newly introduced API if they want to customize the under...</description>
+        </item>
+        <item>
+            <title>Industry News: Scaling-up BERT Inference on CPU (Part 1)</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33348</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33348</guid>
+            <description>Back in October 2019, my colleague Lysandre Debut published a comprehensive (at the time) inference performance 
+benchmarking blog (1). Since then, 🤗 transformers (2) welcomed a tremendous number
+of upcoming architectures and thousands of new models were added to the 🤗 hub (3)
+wh...</description>
+        </item>
+        <item>
+            <title>Using &amp; Mixing Hugging Face Models with Gradio 2.0</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33347</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33347</guid>
+            <description>The Hugging Face Model Hub has more than 10,000 machine learning models submitted by users. You’ll find all kinds of natural language processing models that, for example, translate between Finnish and English or recognize Chinese speech. More recently, the Hub has expanded to eve...</description>
+        </item>
+        <item>
+            <title>Getting Started with Hugging Face Transformers for IPUs with Optimum</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33346</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33346</guid>
+            <description>Sources indicate that transformer models have proven to be extremely efficient on a wide range of machine learning tasks, such as natural language processing, audio processing, and computer vision. However, the prediction speed of these large models can make them impractical for ...</description>
+        </item>
+        <item>
+            <title>Introducing Snowball Fight ☃️, our first ML-Agents environment</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33345</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33345</guid>
+            <description>We're excited to share our first custom Deep Reinforcement Learning environment: Snowball Fight 1vs1 🎉. In a recent development, snowball Fight is a game made with Unity ML-Agents, where you shoot snowballs against a Deep Reinforcement Learning agent. The game is hosted on Huggin...</description>
+        </item>
+        <item>
+            <title>Tech Report: Training CodeParrot 🦜 from Scratch</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33344</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33344</guid>
+            <description>In this blog post we'll take a look at what it takes to build the technology behind GitHub CoPilot, an application that provides suggestions to programmers as they code. In this step by step guide, we'll learn how to train a large GPT-2 model called CodeParrot 🦜, entirely from sc...</description>
+        </item>
+        <item>
+            <title>Perceiver IO: a scalable, fully-attentional model that works on any modality</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33343</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33343</guid>
+            <description>Classify images to find their most likely categories. → Read original article...</description>
+        </item>
+        <item>
+            <title>Gradio is joining Hugging Face!</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33342</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33342</guid>
             <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
         </item>
         <item>
-            <title>Sentence Transformers in the Hugging Face Hub</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32810</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32810</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
+            <title>Latest Update: Active Learning with AutoNLP and Prodigy</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33341</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33341</guid>
+            <description>Sources indicate that active learning in the context of Machine Learning is a process in which you iteratively add labeled data, retrain a model and serve it to the end user. It is an endless process and requires human interaction for labeling/creating the data. In this article, ...</description>
         </item>
         <item>
-            <title>Deploy Hugging Face models easily with Amazon SageMaker</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32809</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32809</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: Welcome spaCy to the Hugging Face Hub</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32808</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32808</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Deep Learning over the Internet: Training Language Models Collaboratively</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32807</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32807</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32806</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32806</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Hugging Face and Graphcore partner for IPU-optimized Transformers</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32805</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32805</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Summer at Hugging Face</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32804</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32804</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Showcase Your Projects in Spaces using Gradio</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32803</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32803</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Liftoff! How to get started with your first ML project 🚀</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32802</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32802</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Policy Gradient with PyTorch</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32801</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32801</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Getting Started with Sentiment Analysis on Twitter</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32800</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32800</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: Introducing The World's Largest Open Multilingual Language Model: BLOOM</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32799</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32799</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Building a Playlist Generator with Sentence Transformers</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32798</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32798</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>The Technology Behind BLOOM Training</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32797</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32797</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>How to train your model dynamically using adversarial data</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32796</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32796</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Advantage Actor Critic (A2C)</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32795</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32795</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: Deploying TensorFlow Vision Models in Hugging Face with TF Serving</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32794</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32794</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Faster Text Generation with TensorFlow and XLA</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32793</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32793</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Introducing newly introduced audio and vision documentation in 🤗 Datasets</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32792</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32792</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: Comments on U.S. National AI Research Resource Interim Report</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32791</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32791</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Tech Report: Nyströmformer: Approximating self-attention in linear time and memory via the Nyström method</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32790</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32790</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Introducing the Private Hub: A New Way to Build With Machine Learning</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32789</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32789</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Proximal Policy Optimization (PPO)</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32788</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32788</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: Train and Fine-Tune Sentence Transformers Models</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32787</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32787</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Deploying 🤗 ViT on Kubernetes with TF Serving</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32786</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32786</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Hugging Face's TensorFlow Philosophy</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32785</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32785</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: Introducing Skops</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32784</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32784</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>A Gentle Introduction to 8-bit Matrix Multiplication for transformers at scale using transformers, accelerate and bitsandbytes</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32783</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32783</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
-        </item>
-        <item>
-            <title>Deep Dive: Vision Transformers On Hugging Face Optimum Graphcore</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-32782</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-32782</guid>
-            <description>Informasi lengkap dapat diakses langsung melalui tautan sumber asli di bawah. → Read original article...</description>
+            <title>Latest Update: Deploy GPT-J 6B for inference using  Hugging Face Transformers and Amazon SageMaker</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-33340</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-33340</guid>
+            <description>Industry observers note that almost 6 months ago to the day, EleutherAI released GPT-J 6B, an open-source alternative to OpenAIs GPT-3. GPT-J 6B is the 6 billion parameter successor to EleutherAIs GPT-NEO family, a family of transformer-based language models based on the GPT arch...</description>
         </item>
 </channel>
 </rss>
