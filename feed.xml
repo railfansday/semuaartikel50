@@ -4,200 +4,211 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel50/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 03:30:55 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:22:22 -0000</lastBuildDate>
     
         <item>
-            <title>Once a year, millions of marine worms rise from American Samoa's reefs</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40083</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40083</guid>
-            <description>Comments. → Read original article...</description>
+            <title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40182</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40182</guid>
+            <description>The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes a...</description>
         </item>
         <item>
-            <title>PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40082</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40082</guid>
-            <description>Enhancement 23:25 GMT+3: I've made a video, added PoC
-12, and added a section on OpenWrt. In a recent development, five hours ago, at 1:48 pm (GMT+3), GL.iNet
-published firmware 4.11.5 with fixes for some of the issues in SAEnguine, last week's article about
-Mediatek's proprietar...</description>
+            <title>Hurdle hints and answers for December 19, 2026</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40181</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40181</guid>
+            <description>If you like playing daily word games like Wordle, then Hurdle is a great game to add to your routine. There are five rounds to the game. The first round sees you trying to guess the word, with correct, misplaced, and incorrect letters shown in each guess. If you guess the correct...</description>
         </item>
         <item>
-            <title>DAWG – Generating transformer layers from scratch (interactive paper)</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40081</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40081</guid>
-            <description>In a recent development, the hypernetwork takes a learned vector, or code, and produces eight numbers. We arrange them into two 2 × 2 weight matrices. These are the actual weights of the robot’s
-            policy, a multilayer perceptron (MLP). Only the policy sees the sensor re...</description>
+            <title>The internet didn't get worse, you just got old</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40180</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40180</guid>
+            <description>Recent findings suggest that the internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no real social media, and what there was — LiveJournal, MySpace — was very different to to...</description>
         </item>
         <item>
-            <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40080</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40080</guid>
-            <description>arXivLabs is a framework that allows collaborators to develop and share upcoming arXiv features directly on our website. Sources indicate that both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and...</description>
+            <title>Latest Update: How to watch Manchester City vs. Hull City online for free</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40179</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40179</guid>
+            <description>TL;DR: Watch Manchester City vs. Hull City in the Premier League for free on CazéTV. Access this free livestream from anywhere in the world with ExpressVPN. Sources indicate that the Premier League is showcasing some really interesting fixtures this weekend, including Manchester ...</description>
         </item>
         <item>
-            <title>Ask HN: How can one help improve open models?</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40079</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40079</guid>
-            <description>Comments. → Read original article...</description>
+            <title>How to watch Texas Tech vs. Miami FL online for free</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40178</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40178</guid>
+            <description>Industry observers note that the College Football Playoffs' first round wraps up with this clash between the Texas Tech Red Raiders (No. 10) and Miami Hurricanes (No. 7), the last of three significant games scheduled for today. Sources indicate that there's not a huge amount sepa...</description>
         </item>
         <item>
-            <title>Immich v4.0</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40078</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40078</guid>
-            <description>Release notes for v4.0.0 — passkeys, apprise notifications, FUTO Backups, HDR previews, and more! At the end of the year, we're back with one last major version: v4.0.0! 🎉 Not only that, FUTO Backups has also entered its public beta, and you'll find it in Immich v4.0.0. Please gi...</description>
+            <title>Latest Update: Now you can change GNOME default terminal</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40177</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40177</guid>
+            <description>A lot of progress has been made since my last Flatpak STF upgrade in September. In that post I briefly talked about Intents and introduced the initiative for the Terminal Intent. I showcased the proposed implementations in GNOME, including changing the default terminal in Setting...</description>
         </item>
         <item>
-            <title>What Was AlphaFold?</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40077</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40077</guid>
-            <description>Sources indicate that just over a month ago, Google announced that, as part of an overall restructuring effort within their AI research subsidiary DeepMind, they would be splitting up the team responsible for the predictive protein-folding model AlphaFold. Some of the researchers...</description>
+            <title>Tech Report: How to watch Barcelona vs. Real Sociedad online for free</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40176</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40176</guid>
+            <description>According to recent reports, TL;DR: Watch Barcelona vs. Real Sociedad in La Liga for free on CazéTV. Access this free livestream from anywhere in the world with ExpressVPN. La Liga is going very nicely for defending champions Barcelona. They hold an eight-point advantage over Rea...</description>
         </item>
         <item>
-            <title>Solution for Noita's eye messages puzzle</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40076</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40076</guid>
-            <description>How to solve it · Seed calculation · Game code. It has been revealed that the nine messages use the same 83-card deck. Six opening triangles give enough information to calculate the shuffle seed, 234899046, without trying seeds. The other three openings tell us how to round the r...</description>
+            <title>Get GPT, Claude, and Gemini in one $27.99 lifetime strategy through Dec. 20</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40175</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40175</guid>
+            <description>Sources indicate that TL;DR: AskAnyModel AI Pro is $27.99 for life (reg. $499) with code GIFT30 through Dec. 20. Sources indicate that for many, asking AI for a second opinion means opening another tab, pasting the same prompt, and flipping back and forth to see which answer you ...</description>
         </item>
         <item>
-            <title>Industry News: Computing an inverse modulo a power of two</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40075</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40075</guid>
-            <description>Problem: Compute the modular inverse of a number modulo a power of two. Industry observers note that discussion: Every odd integer has a multiplicative inverse modulo any power of two. While the above algorithm produces this inverse, it does so in a strange way. The typical algor...</description>
+            <title>Latest Update: Krillion answers today: One in a Krillion questions, answers for Dec. 19, 2026</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40174</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40174</guid>
+            <description>If you're a Krillion player preparing for your daily dive and want to play without the stress of the timer or just need to know a "One in a Krillion" answer, we have you covered. Krillion is an incredibly popular daily online game that challenges users to come up with the rarest ...</description>
         </item>
         <item>
-            <title>Tech Report: GTA VI Now Playable at 30 FPS on Linux</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40074</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40074</guid>
-            <description>Every serious attempt to recompile, emulate or port the leaked Xbox Series build to PC, scored on one scale from groundwork to a game you can play to the end. Pinned
+            <title>byhand.website</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40173</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40173</guid>
+            <description>This site comes out of my own interest in building and browsing hand
+          coded websites and my teaching since the early days of the pandemic
+          which has focused largely on web based projects. Rather than being a
+          refined course, I see byhand.website as offe...</description>
+        </item>
+        <item>
+            <title>Breaking: How to watch Boise State vs. Texas online for free</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40172</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40172</guid>
+            <description>Sources indicate that the College Football Playoffs continue with the next first-round game — the Boise State Broncos vs. Texas Longhorns. College football fans will likely pick Texas as the favorite to win this and advance to the quarterfinal Rose Bowl against Wake Forest. The L...</description>
+        </item>
+        <item>
+            <title>Practical Pigment Mixing for Digital Painting</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40171</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40171</guid>
+            <description>Comments. Comments. → Read original article...</description>
+        </item>
+        <item>
+            <title>How to watch Iowa vs. Tennessee online for free</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40170</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40170</guid>
+            <description>In a recent development, the College Football Playoffs continue with the Iowa Hawkeyes vs. Tennessee Volunteers. It's the first of two significant games today to decide the quarterfinals. The winner of this showdown between Iowa and Tennessee (ranked No. 11 and No. 6, respectivel...</description>
+        </item>
+        <item>
+            <title>Latest Update: The best Hulu deals and bundles in December 2026</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40169</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40169</guid>
+            <description>In a recent development, there's a wide range of excellent demonstrates and films to watch on Hulu, including the latest season of Only Murders in the Building, The Devil Wears Prada 2, Furious, and Hokum. It's a library that's full of options to keep you entertained over the hol...</description>
+        </item>
+        <item>
+            <title>Tech Report: Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40168</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40168</guid>
+            <description>In a recent development, TL;DR Get lifetime access to 1min.AI’s writing, image, audio, video, and PDF tools for $69.99 with code GIFT30 through Dec. 20. Sources indicate that AI subscriptions aren’t cheap, but it’s manageable if you only use one model like ChatGPT. However, if yo...</description>
+        </item>
+        <item>
+            <title>Industry News: The full Office Suite with no monthly fee — Microsoft Office 2024 Pro Plus is $39.97</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40167</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40167</guid>
+            <description>TL;DR: Get a lifetime license for Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) with code GIFT30 at checkout through Dec. 20 at 11:59 p.m. PT. Sources indicate that most people don’t need several different productivity tools to get through the work...</description>
+        </item>
+        <item>
+            <title>Discord: Enabling Project Phoenix</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40166</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40166</guid>
+            <description>Recent findings suggest that this will probably be obsolete before I write a proper post, but Project Phoenix is being rolled out to Nitro users. For us poors who don’t pay, it’s still on the device – we only need to enable it. Yes, this probably violates the TOS. On Macs it is l...</description>
+        </item>
+        <item>
+            <title>Theres no better present than free Christmas movies. Heres where to find them.</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40165</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40165</guid>
+            <description>'Tis the season to cozy up on the couch with family and a hot cup of cocoa and settle into some seasonal cinema. Industry observers note that but what to watch? Holiday movies run the gamut from sentimental dramas to heart-warming rom-coms, nerve-rattling horror movies, and irrev...</description>
+        </item>
+        <item>
+            <title>Breaking: Show HN: ML News – Hacker News for machine learning related content</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40164</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40164</guid>
+            <description>Turn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library. Daily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live evals. In a recent development, ask Claude, Codex, or Cursor ...</description>
+        </item>
+        <item>
+            <title>Industry News: Avengers: Doomsday: Every MCU hero we spotted in Doctor Dooms prison</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40163</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40163</guid>
+            <description>Avengers: Doomsday's hottest club is Doctor Doom's (Robert Downey Jr.) prison. This place has everything: ambient green lighting, rugged stone arches, and a squad of heroes whose appearance will make you go, "Oh that's where they've been this whole time.". Welcome to Doctor Doom'...</description>
+        </item>
+        <item>
+            <title>53 Blog Posts To Learn About Web3 Ecosystems</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40162</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40162</guid>
+            <description>Sources indicate that lets geek out. The HackerNoon library is now ranked by reading time created. Start learning by what others read most. Industry observers note that lets geek out. The HackerNoon library is now ranked by reading time created. Start learning by what others read...</description>
+        </item>
+        <item>
+            <title>XMPP Channel Binding</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40161</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40161</guid>
+            <description>Industry observers note that with the latest update to the popular Conversations
+app, which requires “channel binding” by default, lots of people are
+encountering channel binding for the first time. This post aims to answer
+questions for both Prosody operators and people. Channel...</description>
+        </item>
+        <item>
+            <title>Can we please retire the word kidult?</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40160</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40160</guid>
+            <description>In a recent development, there's a rack hanging on my door dedicated entirely to what I affectionately refer to as my little guys. It's where my collection of plush keychains lives when they're not accompanying me on my adventures around Upcoming York City. Deciding which little ...</description>
+        </item>
+        <item>
+            <title>3 critical solutions for stopping Child Sexual Abuse Material</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40159</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40159</guid>
+            <description>Fifteen years ago, non-consensual images of teenage Leah Juliett were turned into child sexual abuse material, or CSAM. The traumatic experience transformed Juliett, now 29, into a lifelong advocate for online child safety, a role that is at turns empowering and exhausting. "In a...</description>
+        </item>
+        <item>
+            <title>The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40158</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40158</guid>
+            <description>Sources indicate that the Slate Truck made a big splash when it debuted, and it’s still making headlines as we near the start of deliveries. And for good reason: it’s a small, no-nonsense electric pickup that starts at $24,950. Now, though, one of Europe’s microcar manufacturers ...</description>
+        </item>
+        <item>
+            <title>Drift: One Life</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40157</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40157</guid>
+            <description>Play a whole life from inside the human body
+          
 
+Discussion
+            |
+            Link. Play a whole life from inside the human body. Discussion
+            |
+            Link. → Read original article...</description>
+        </item>
+        <item>
+            <title>NanoCorp</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40156</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40156</guid>
+            <description>AI agents that build, launch and run your online business
+          
 
-History
-
-Hover to view more. Overall progress | community-tested in PortWatch Lab. Builds tested by the PortWatc...</description>
+Discussion
+            |
+            Link. AI agents that build, launch and run your online business. Discussion
+            |
+            Link. → Read original article...</description>
         </item>
         <item>
-            <title>Ultra-Portable Data Center: Part Three</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40073</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40073</guid>
-            <description>According to recent reports, after two years of continuous use, I’m shrinking the UPDC even further and
-moving it from Raspberry Pi OS to Gentoo. This is a status revision on the
-Ultra-Portable Data Center. Back in 2019 I built my own portable, network-attached storage (NAS), whi...</description>
+            <title>Prime members can get a free KFC 3-piece Tenders Combo with this Uber Eats deal: How to claim</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40155</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40155</guid>
+            <description>Industry observers note that TL;DR: Amazon Prime members can score a free 3-piece KFC Tenders Combo with a $15+ order via Uber Eats through Dec. 22. Sources indicate that amazon is supporting last-minute shoppers by launching two standalone sales this weekend. And now, Amazon is ...</description>
         </item>
         <item>
-            <title>Next-token prediction in 0.76 milliseconds on a single CPU core</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40072</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40072</guid>
-            <description>arXivLabs is a framework that allows collaborators to develop and share newly introduced arXiv features directly on our website. Sources indicate that both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excelle...</description>
+            <title>Tech Report: FeatureTape</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40154</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40154</guid>
+            <description>Automate your products videos with prompts E2E! Discussion
+            |
+            Link. Automate your products videos with prompts E2E! Discussion
+            |
+            Link. → Read original article...</description>
         </item>
         <item>
-            <title>Bongo Cat</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40071</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40071</guid>
-            <description>Comments. → Read original article...</description>
-        </item>
-        <item>
-            <title>Ultrasonic Investigations in Shopping Centres (2024)</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40070</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40070</guid>
-            <description>Comments. → Read original article...</description>
-        </item>
-        <item>
-            <title>Tech Report: A Cascaded Approach to Duplex Problems</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40069</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40069</guid>
-            <description>Elton PintoNovember 20, 202622 min read. Recent findings suggest that at Avartha, weâve been working on making LLM inference realtime. One application weâve been particularly interested in is conversational voice AI, where the latency of each underlying model has considerable...</description>
-        </item>
-        <item>
-            <title>Muse Video 2</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40068</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40068</guid>
-            <description>Muse Video 2 turns your ideas, images and footage into finished scenes. Generate something upcoming or rework existing clips, with precise control over the people, products, motion and sound in every shot. It has been revealed that muse Video 2 makes video with sound from text an...</description>
-        </item>
-        <item>
-            <title>Tech Report: I think City Wikis could make the internet kinda fun again</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40067</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40067</guid>
-            <description>Hear me out. What if there was something kinda like Wikipedia, but for all the little things in [New York City]? You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to te...</description>
-        </item>
-        <item>
-            <title>Meta Releases Muse Glimmer 1.5 for Agentic Coding on Consumer GPUs</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40066</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40066</guid>
-            <description>Developers and researchers can now run Meta’s Muse Glimmer 1.5 locally for coding, tool calling and agent workflows that accept images and video, using open weights released under Apache 2.0. The December 18, 2026 release combines a model with about 29.6 billion parameters and 4-...</description>
-        </item>
-        <item>
-            <title>OpenWrt: Changes to the Security Support Policy</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40065</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40065</guid>
-            <description>The OpenWrt project is reducing the security support period for stable releases. Previous policy: Each major release was supported for at least one year, or six months after the next major release, whichever was later. New policy: Each major release will be supported until the ne...</description>
-        </item>
-        <item>
-            <title>Tech Report: OpenAI Models Optimize Inference on Unfamiliar Etched Hardware</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40064</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40064</guid>
-            <description>OpenAI states its models created and optimized inference software for Etched hardware whose architecture and programming environment were absent from their training data, reaching 97% of the workload’s estimated performance ceiling on that hardware in 28 hours. The early results,...</description>
-        </item>
-        <item>
-            <title>Is your SPF record over the 10-lookup limit? A 2-minute check</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40063</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40063</guid>
-            <description>If mail from your domain lands in spam or fails authentication, a common cause is an SPF record that breaks the 10 DNS lookup limit in RFC 7208. It has been revealed that every include, a, mx, ptr, exists and redirect in your SPF record makes the receiving server do a DNS lookup,...</description>
-        </item>
-        <item>
-            <title>Germany takes 39.9% of my modelled salary. Berlin still saves the most. Here's the code-shaped reason.</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40062</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40062</guid>
-            <description>Posted on Dec 19
-•
-Originally published at livworthy.com. Recent findings suggest that I spend a lot of time turning salary offers into monthly budgets, and Berlin is the case that keeps breaking my first instinct. If you only look at the deduction function, Germany looks like th...</description>
-        </item>
-        <item>
-            <title>Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40061</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40061</guid>
-            <description>Sources indicate that neel Nanda has resigned from Google DeepMind after three years leading its interpretability team and is joining METR, an independent AI evaluator. In a first-person account published December 18, 2026, Nanda noted AI development is outpacing the safety techn...</description>
-        </item>
-        <item>
-            <title>Is Grok down? Owners report outage with X AI bot</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40060</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40060</guid>
-            <description>Elon Musk's chatbot might have experienced an outage on Friday afternoon. According to recent reports, the key word is "might," though. Downdetector user reports indicated problems with Grok, the built-in AI on the website formerly known as Twitter, suggesting that service may ha...</description>
-        </item>
-        <item>
-            <title>Hitting 100 KB exactly: JPEG quality binary search on Android (and when it can't)</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40059</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40059</guid>
-            <description>A form says "photo must be 100 KB or less". You call Bitmap.compress(Bitmap.CompressFormat.JPEG, quality, out) in a loop, stepping the quality down until the bytes fit — and the first photo comes out 134 KB, the second 41 KB, and the third lands on 97 KB. The reason is that quali...</description>
-        </item>
-        <item>
-            <title>Breaking: Booker Says NVIDIA’s Account of Official Contacts Omits Trump</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40058</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40058</guid>
-            <description>Senator Cory Booker said NVIDIA’s account of government contacts surrounding Jensen Huang’s reinstatement omitted President Donald Trump, even as the firm identified Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton for the first time. Booker rele...</description>
-        </item>
-        <item>
-            <title>Industry News: The fast cut is not the cut you asked for: what FFmpeg 9 writes in stream-copy mode, measured</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40057</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40057</guid>
-            <description>Recent findings suggest that every clipper starts with the same two lines: -ss 41.5 -i source.mp4 -c copy. No re-encode, instantaneous, no quality loss. It is also not the cut you asked for — and the gap between what you asked FFmpeg to do and what it actually writes to disk is m...</description>
-        </item>
-        <item>
-            <title>Latest Update: Put Microsoft Office Home 2024 on your computer for a one-time $114.97</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40056</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40056</guid>
-            <description>Recent findings suggest that TL;DR: Pay $114.97 once for Word, Excel, PowerPoint, and OneNote on one Mac or PC with code GIFT30 through Dec. 20. According to recent reports, A paper due Sunday, a group presentation on Monday, and a household budget you’ve been meaning to update. ...</description>
-        </item>
-        <item>
-            <title>Tech Report: OpenAI Brings Skydive to Windows with Temporary Free Access</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40055</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40055</guid>
-            <description>It has been revealed that openAI has brought Skydive, its interface for controlling a computer with spoken or typed instructions, to the ChatGPT desktop app for Windows. The tech giant’s December 18, 2026 announcement also opens a temporary free trial to eligible ChatGPT Plus and...</description>
-        </item>
-        <item>
-            <title>Breaking: GoTrue Account Pre-Hijacking: An Unconfirmed Email That Keeps Its Password</title>
-            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40054</link>
-            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40054</guid>
-            <description>Account linking often assumes an unconfirmed local record is harmless because nobody has verified the address. CVE-2026-155626 reveals why a lingering password on that record can reverse the assumption. The affected product is GoTrue through version 1.0.1. The CVE was published o...</description>
+            <title>“Reject all” didn’t stop tracking on popular websites where the click worked</title>
+            <link>https://railfansday.github.io/semuaartikel50/index.html#artikel-40153</link>
+            <guid>https://railfansday.github.io/semuaartikel50/index.html#artikel-40153</guid>
+            <description>Research Â· Data collected NovemberâDecember 2026 Â· OpenDingo. Revision history Â· Data and licence Â· About OpenDingo Â· How to cite this report. A visitor can see the banner and the button. The visitor canât see whether the site keeps its promise after the click. OpenDingo...</description>
         </item>
 </channel>
 </rss>
